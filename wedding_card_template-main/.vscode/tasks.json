@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "liveServer",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "-e",
+        "const liveServer = require('live-server'); liveServer.start({port: 5500, root: '${workspaceFolder}/music', browser: 'none'});"
+      ],
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": {
+          "regexp": ".*",
+          "file": 1,
+          "location": 2,
+          "message": 3
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": ".*"
+        }
+      }
+    },
+    {
+      "label": "terminateLiveServer",
+      "type": "shell",
+      "command": "taskkill",
+      "args": ["/IM", "node.exe", "/F"],
+      "windows": {
+        "command": "taskkill",
+        "args": ["/IM", "node.exe", "/F"]
+      },
+      "problemMatcher": []
+    }
+  ]
+}

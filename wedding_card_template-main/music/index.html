@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ========== MUSIC PLAYER ========== -->
+    <!-- <div class="music-player">
+  <button id="musicBtn" onclick="toggleMusic()" title="Mute/Unmute Music">
+    🔇
+  </button>
+
+  <audio id="weddingSong" autoplay loop muted>
+    <source src="audio/wedding-song.mpeg" type="audio/mpeg" />
+  </audio>
+</div> -->
+
+    <!-- <div class="hero-entrance" id="envelopeContainer">
+      <div class="gift-box-container">
+        <div class="envelope-card">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <div class="card-content">
+              <p class="invitation-text">
+                Two Hearts, One Beautiful Journey.
+              </p>
+              <h1 class="couple-names">Sammed & Pradnya</h1>
+              <p class="wedding-date">27 June 2026</p>
+            </div>
+          </div>
+        </div>
+        <div class="gift-box-message">
+          <h1 class="welcome-text">We're Getting Married!</h1>
+          <p class="click-text">Click to Open</p>
+        </div>
+      </div>
+      <div class="sparkles-container"></div>
+    </div> -->
+
+    <div class="hero-entrance" id="envelopeContainer">
+      <div class="gift-box-container">
+        <div class="envelope-card">
+          <div class="envelope-flap"></div>
+
+          <div class="envelope-body">
+            <div class="card-content">
+              <p class="invitation-text">
+                Together with our families,<br />
+                we invite you to celebrate<br />
+                the beginning of our forever.
+              </p>
+
+              <!-- <h1 class="couple-names">Sammed & Pradnya</h1> -->
+
+              <p class="wedding-date">27 June 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-box-message">
+          <h1 class="welcome-text">A Beautiful Journey Begins</h1>
+
+          <p class="click-text">Open Invitation</p>
+        </div>
+      </div>
+
+      <div class="sparkles-container"></div>
+    </div>
+    <audio id="weddingSong" loop>
+      <source src="audio/wedding-song.mpeg" type="audio/mpeg" />
+    </audio>
+
+    <div id="mainContent" style="display: none">
+      <!-- <div id="countdown"></div> -->
+
+      <!-- ========== HEADER SECTION ========== -->
+      <header class="header">
+        <video class="header-video" autoplay muted loop>
+          <source src="video/bg-1.mp4" type="video/mp4" />
+        </video>
+        <div class="header-overlay"></div>
+        <div class="header-content">
+          <p class="small-text">
+            Sammed <br />& <br />
+            Pradnya
+          </p>
+          <p class="main-text">Together, we begin our forever.</p>
+          <p class="date">27 June 2026</p>
+          <hr />
+        </div>
+
+        <div class="highlight">
+          <div class="scroll-hint">
+            <div class="mouse">
+              <div class="wheel"></div>
+            </div>
+            <p>Scroll</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- ========== COUNTDOWN SECTION ========== -->
+      <section class="countdown-section">
+        <div id="countdown"></div>
+      </section>
+
+      <!-- ========== GALLERY SECTION ========== -->
+      <section class="gallery-section">
+        <div class="gallery-header">
+          <h2>Our Beautiful Moments</h2>
+        </div>
+
+        <div class="gallery-content">
+          <video
+            src="https://www.pexels.com/download/video/10212504/"
+            controls
+            autoplay
+            muted
+          ></video>
+          <p class="gallery-description">
+            Our Beautiful Moments Captured in time, Forever in our hearts.
+          </p>
+
+          <div class="divider">
+            <span></span>
+            <span class="icon">✦</span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== VENUE SECTION ========== -->
+      <section class="venue-section">
+        <div class="venue-content">
+          <h2>Our Cherished Venue</h2>
+          <h3>Hemareddy Kalyan Mantap Jamakhandi</h3>
+        </div>
+        <div class="venue-img">
+          <img src="./images/kalyan mantap.png" alt="venue" />
+        </div>
+        <!-- <div class="venue-button">
+          <a
+            href="<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.227267939015!2d75.3251064!3d16.514620199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc73d358cbbb3b5%3A0xd4ea726b2d7c30fa!2sHemareddy%20Kalyana%20Mantapa..Kunchanur%20R%20C%20%2C%20Jamkhandi!5e0!3m2!1sen!2sin!4v1778915079508!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+            target="_blank"
+            class="direction-btn"
+          >
+            Get Direction
+          </a>
+        </div> -->
+        <div class="venue-button">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Hemareddy+Kalyana+Mantapa+Jamkhandi"
+            target="_blank"
+            class="direction-btn"
+          >
+            Get Direction
+          </a>
+        </div>
+      </section>
+
+      <!-- ========== EVENTS SECTION ========== -->
+      <section class="events-container">
+        <div class="events-wrapper">
+          <div class="event-section">
+            <div class="event-card">
+              <div class="event-image">
+                <img src="./images/haladi.png" alt="Haladi ceremony" />
+                <div class="event-overlay"></div>
+              </div>
+              <div class="event-details">
+                <p class="event-time">Thursday, June 26 • 7:00 PM</p>
+                <h2 class="event-title">Haladi</h2>
+                <p class="event-description">
+                  A vibrant celebration of turmeric and traditions, blessing the
+                  bride with golden beauty and joy. Join us for this sacred
+                  ritual filled with music, laughter, and blessings.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-section">
+            <div class="event-card">
+              <div class="event-image">
+                <img src="./images/sangeet.png" alt="Sangit ceremony" />
+                <div class="event-overlay"></div>
+              </div>
+              <div class="event-details">
+                <p class="event-time">Thursday, June 26 • 10:00 PM</p>
+                <h2 class="event-title">Sangit</h2>
+                <p class="event-description">
+                  An enchanting evening of music, dance, and celebration with
+                  family and friends. Experience the magic of traditional
+                  performances and joyful moments.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-section">
+            <div class="event-card">
+              <div class="event-image">
+                <img src="./images/wedding.png" alt="Wedding ceremony" />
+                <div class="event-overlay"></div>
+              </div>
+              <div class="event-details">
+                <p class="event-time">Friday, June 27 • 11:00 AM</p>
+                <h2 class="event-title">Wedding Ceremony</h2>
+                <p class="event-description">
+                  Exchanging vows under blessings, surrounded by love and
+                  lifelong commitments. The beginning of our forever journey
+                  together.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========= WEDDING INVITATION CARD SECTION ========= -->
+
+      <section class="wedding-card-section">
+        <div class="section-heading">
+          <h2>Wedding Invitation</h2>
+          <p>With joyful hearts, we invite you to celebrate our special day.</p>
+        </div>
+
+        <div class="wedding-card-wrapper">
+          <img
+            src="./images/wcard.png"
+            alt="Wedding Invitation Card"
+            class="main-wedding-card"
+          />
+        </div>
+      </section>
+
+      <!-- ========== ENGAGEMENT SECTION ========== -->
+      <section class="engagement-section">
+        <div class="section-header">
+          <h2>Share Your Love</h2>
+          <p>
+            RSVP, wishes, and advice for the couple — every message becomes part
+            of their celebration.
+          </p>
+        </div>
+
+        <div class="engagement-grid">
+          <div class="engagement-card rsvp-card">
+            <div class="card-icon">💌</div>
+            <h3>RSVP</h3>
+            <p class="card-text">
+              Let the couple know you will attend and save your place at the
+              celebration.
+            </p>
+            <form id="rsvpForm">
+              <input
+                type="text"
+                id="rsvpName"
+                placeholder="Your Name"
+                required
+              />
+              <input
+                type="email"
+                id="rsvpEmail"
+                placeholder="Your Email"
+                required
+              />
+              <div class="attending-options">
+                <label
+                  ><input type="radio" name="attending" value="yes" required />
+                  Yes, I'll attend</label
+                >
+                <label
+                  ><input type="radio" name="attending" value="no" /> Sorry, I
+                  can't attend</label
+                >
+              </div>
+              <!-- <select id="rsvpGuests">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+              </select> -->
+
+              <button type="submit" class="action-btn">Confirm RSVP</button>
+            </form>
+          </div>
+
+          <div class="engagement-card wishes-card">
+            <div class="card-icon">🌸</div>
+            <h3>Send a Wish</h3>
+            <p class="card-text">
+              Share a warm wish, memory, or blessing for the newlyweds.
+            </p>
+            <textarea
+              id="wishesInput"
+              placeholder="Write your wish here..."
+            ></textarea>
+            <button type="button" class="action-btn" id="wishSendBtn">
+              Send Wishes
+            </button>
+          </div>
+
+          <div class="engagement-card advice-card">
+            <div class="card-icon">✨</div>
+            <h3>Give Advice</h3>
+            <p class="card-text">
+              Offer one loving piece of advice for their married life.
+            </p>
+            <textarea
+              id="adviceInput"
+              placeholder="Your advice for the couple..."
+            ></textarea>
+            <button type="button" class="action-btn" id="adviceSendBtn">
+              Send Advice
+            </button>
+          </div>
+        </div>
+
+        <div class="submission-confirmation" id="submissionConfirmation"></div>
+      </section>
+
+      <!-- ========== FOOTER SECTION ========== -->
+      <footer class="footer">
+        <div class="footer-content">
+          <h2 class="footer-title">With Love & Blessings</h2>
+          <p class="footer-description">
+            We can't wait to share the beginning of our forever with you. Your
+            presence and blessings mean the world to us.
+          </p>
+          <p class="footer-tag">TOGETHER WITH OUR FAMILIES</p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ========== LOVABLE AI CHAT WIDGET ========== -->
+    <script>
+      (function () {
+        const script = document.createElement("script");
+        script.src = "https://cdn.lovable.dev/chat-widget.js";
+        script.async = true;
+        script.onload = function () {
+          if (window.LovableChat) {
+            window.LovableChat.init({
+              projectId: "YOUR_LOVABLE_PROJECT_ID",
+              theme: {
+                primaryColor: "#3f5d33",
+                accentColor: "#c9a96e",
+                borderRadius: "15px",
+                fontFamily: '"Georgia", serif',
+              },
+              position: "bottom-right",
+              title: "Wedding Assistant",
+              subtitle: "Ask us anything about the celebration!",
+              messages: {
+                welcome: "Welcome! 💍 How can we help you with our wedding?",
+                placeholder: "Type your question here...",
+              },
+            });
+          }
+        };
+        document.body.appendChild(script);
+      })();
+    </script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
